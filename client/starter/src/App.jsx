@@ -260,7 +260,7 @@ function Navbar() {
 
 function Hero() {
     const title = [
-        ["The", "First", "Step",],
+        ["The", "First", "Step"],
         ["to your", "Dream", "Interior"],
     ];
 
@@ -718,7 +718,7 @@ function ChatWidget() {
                         animate={{ opacity: 1, y: 0, scale: 1 }}
                         exit={{ opacity: 0, y: 24, scale: 0.96 }}
                         transition={{ duration: 0.24, ease: "easeOut" }}
-                        className="mb-4 flex h-[min(520px,calc(100svh-7rem))] w-[calc(100vw-2.5rem)] flex-col overflow-hidden rounded-[1.75rem] border border-white/70 bg-ivory shadow-2xl shadow-stone-950/20 sm:w-[360px]"
+                        className="mb-4 flex h-[500px] max-w-[440px] flex-col overflow-hidden rounded-[1.75rem] border border-white/70 bg-ivory shadow-2xl shadow-stone-950/20"
                         aria-label="Nord AI chat">
                         <div className="bg-walnut p-4 text-ivory">
                             <div className="flex items-center justify-between gap-3">
@@ -769,12 +769,12 @@ function ChatWidget() {
 
                         <div className="flex-1 overflow-y-auto px-4 py-5">
                             {!currentSession?.messages.length && (
-                                <div className="rounded-[1.25rem] bg-white p-4 text-sm leading-6 text-ash shadow-sm">
-                                    <p className="font-semibold text-charcoal">Hi! I'm Nord AI.</p>
+                                <div className="mr-auto max-w-[80%] rounded-3xl rounded-bl-md border border-walnut/10 bg-white px-5 py-3.5 text-sm text-walnut shadow-sm">
+                                    <p className="font-semibold">Hi there! I'm Nord AI.</p>
 
-                                    <p className="mt-3">Let's create a space you'll love!</p>
+                                    <p className="mt-3 leading-7">Let's create a space you'll love!</p>
 
-                                    <p className="mt-3">
+                                    <p className="mt-3 leading-7">
                                         Tell me about your room, and I'll provide personalized design recommendations
                                         before you connect with our team.
                                     </p>
