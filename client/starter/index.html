@@ -3,26 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Gemini AI Chatbot</title>
-  <link rel="stylesheet" href="style.css"/>
+  <meta name="description" content="Nord Studio creates warm, timeless, and personalized interiors for homes and commercial spaces." />
+  <title>Nord Studio | Interior Design</title>
 </head>
-<body>
-  <div class="container">
-    <div class="header">
-      <div>
-        <p class="eyebrow">Nord Studio</p>
-        <h1>Nord AI Chatbot</h1>
-      </div>
-      <button type="button" id="new-chat-button" class="secondary-button">New Chat</button>
-    </div>
-    <label class="session-label" for="session-select">Chat session</label>
-    <select id="session-select"></select>
-    <div id="chat-box" class="chat-box"></div>
-    <form id="chat-form">
-      <input type="text" id="user-input" placeholder="Type your message..." autocomplete="off" required />
-      <button type="submit">Send</button>
-    </form>
-  </div>
-  <script src="script.js"></script>
+<body class="bg-stone-50 text-stone-950 antialiased">
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
 </body>
 </html>

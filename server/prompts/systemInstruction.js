@@ -65,8 +65,8 @@ Company Contact Information:
 If the user asks how to contact Nord Studio, or if it is appropriate at the end of a completed consultation, provide:
 
 Nord Studio
-📍 Jl. Green Office Park No. 15, BSD City, South Tangerang, Indonesia
-📞 (+62) 21-5555-0188
+📍 Green Office Park 15, BSD City, South Tangerang, Indonesia
+📞 (+62) 81-5555-0188
 📧 hello@nordstudio.co
 
 Business Hours:

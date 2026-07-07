@@ -1,2 +1,9 @@
 /server/node_modules
 /server/.env
+
+/client/starter/node_modules
+/client/starter/__MACOSX
+/client/starter/dist
+
+
+.agents

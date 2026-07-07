@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --color-ivory: #fbf7f0;
+  --color-linen: #efe4d4;
+  --color-clay: #b88b6b;
+  --color-walnut: #4c3529;
+  --color-ash: #81766c;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+}
+
+button,
+a,
+input,
+select {
+  outline-offset: 4px;
+}
+
+::selection {
+  background: #d9c0aa;
+  color: #2f211a;
+}
