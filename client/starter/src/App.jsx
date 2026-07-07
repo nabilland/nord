@@ -260,8 +260,8 @@ function Navbar() {
 
 function Hero() {
     const title = [
-        ["Design", "Spaces"],
-        ["That", "Feel", "Like", "Home"],
+        ["The", "First", "Step",],
+        ["to your", "Dream", "Interior"],
     ];
 
     return (
@@ -704,7 +704,7 @@ function ChatWidget() {
 
         const interval = setInterval(() => {
             setGreetingIndex((prev) => (prev + 1) % greetings.length);
-        }, 7000);
+        }, 3000);
 
         return () => clearInterval(interval);
     }, [isOpen, hasInteracted]);
@@ -728,7 +728,7 @@ function ChatWidget() {
                                     </div>
                                     <div>
                                         <h2 className="font-semibold">Nord AI</h2>
-                                        <p className="text-xs text-ivory/70">Interior consultation assistant</p>
+                                        <p className="text-xs text-ivory/70">Virtual Interior Consultation Assistant</p>
                                     </div>
                                 </div>
                                 <button
@@ -770,7 +770,14 @@ function ChatWidget() {
                         <div className="flex-1 overflow-y-auto px-4 py-5">
                             {!currentSession?.messages.length && (
                                 <div className="rounded-[1.25rem] bg-white p-4 text-sm leading-6 text-ash shadow-sm">
-                                    Hi, I am Nord AI. Tell me about your room, style, budget, or layout challenge.
+                                    <p className="font-semibold text-charcoal">Hi! I'm Nord AI.</p>
+
+                                    <p className="mt-3">Let's create a space you'll love!</p>
+
+                                    <p className="mt-3">
+                                        Tell me about your room, and I'll provide personalized design recommendations
+                                        before you connect with our team.
+                                    </p>
                                 </div>
                             )}
                             <div className="space-y-3">
