@@ -718,7 +718,7 @@ function ChatWidget() {
                         animate={{ opacity: 1, y: 0, scale: 1 }}
                         exit={{ opacity: 0, y: 24, scale: 0.96 }}
                         transition={{ duration: 0.24, ease: "easeOut" }}
-                        className="mb-4 flex h-[500px] max-w-[440px] flex-col overflow-hidden rounded-[1.75rem] border border-white/70 bg-ivory shadow-2xl shadow-stone-950/20"
+                        className="mb-4 flex h-[550px] max-w-[440px] flex-col overflow-hidden rounded-[1.75rem] border border-white/70 bg-ivory shadow-2xl shadow-stone-950/20"
                         aria-label="Nord AI chat">
                         <div className="bg-walnut p-4 text-ivory">
                             <div className="flex items-center justify-between gap-3">
